@@ -67,4 +67,4 @@ More detail: [Architecture](docs/ARCHITECTURE.md) · [Engineering highlights](do
 **Nishan Vaghani**, software developer and AI engineer. I build tools that people use in their daily work,
 and I use AI coding agents to ship them fast without lowering quality.
 
-<!-- Add your contact line here: LinkedIn / email -->
+[LinkedIn](https://www.linkedin.com/in/nishan-vaghani)

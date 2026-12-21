@@ -13,4 +13,4 @@ quotes parts against five distributor APIs and writes the customer email, with l
   workflows
 - **Domain:** electronics manufacturing (SMT), BOMs, component sourcing
 
-<!-- Contact: LinkedIn / email -->
+[LinkedIn](https://www.linkedin.com/in/nishan-vaghani)
