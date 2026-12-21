@@ -1,0 +1,18 @@
+# Release history
+
+A short, public version of the project's changelog (42 releases). Newest first.
+
+| Version | Date | What shipped |
+|---|---|---|
+| 3.16 | 2026-12-21 | **Help on every page:** a ? panel and a guided tour offered on the first visit. "Keep for later" in the customer email regrouped by topic and part, with part numbers. |
+| 3.15 | 2026-12-21 | **Customer email from the quote** (only what wins or protects the deal). **Wider market:** find parts nobody stocks, with approved substitutes. Quote or skip single lines. |
+| 3.14 | 2026-12-18 | **Permissions per activity:** 13 activities, 4 roles, per-person overrides; prices hidden without "See prices". One look on every page. Obsolete parts flagged with a replacement. |
+| 3.13 | 2026-12-18 | **Personal logins**, https, encrypted vendor API keys, fair per-vendor API limits. |
+| 3.12 | 2026-12-18 | **Compare two machine programs** before choosing one. Excel and CSV exports protected against formula injection. |
+| 3.11 | 2026-12-16/17 | **Quote home page** in sections. Origin check on forms over http. Nightly backups with a restore script; the app warns when the last backup is old. |
+| 3.10 | 2026-12-16 | **Cheapest vs. vendor priority** quoting, compared side by side. Part data: X-ray, no wash, moisture (MSL), pins. Ships-from per offer. Column-layout learning for BOMs. |
+| 3.9 | 2026-12-10/12 | One-click distributor cart. Choose a vendor or tariff per line by hand. Date format and time zone for the whole app. |
+| 3.8 | 2026-12-10 | **Customer price** (markup, assembly rates, setup, margin). Exact tariffs from a vendor cart. API use counted per vendor. |
+| 3.5 - 3.7 | 2026-12-09/10 | **Quoting** grows to Mouser, DigiKey, Newark, Arrow and TTI. Several quantities in one quote, price-break tips, cheaper alternates. |
+| 3.0 - 3.4 | 2026-12-07/09 | **Portal redesign:** a tool per page in the order of the work, a dashboard, project pages, stored results with links that keep working, the activity log with file fingerprints, the parts library, AOI files, the stencil list in sync with Excel. |
+| 2.x and before | to 2026-12-05 | Feeder setup from binary machine programs, project search over network folders, BOM normalizing, SMT program files (scrubbed BOM and XY), next-job changeover, common parts. |
