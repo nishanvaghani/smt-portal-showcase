@@ -1,7 +1,8 @@
 ### Hi, I'm Nishan 👋
 
-Software developer and AI engineer. I build tools that people rely on in their daily work, and I use AI
-coding agents to ship them quickly without lowering quality: tests first, review gates, written rules.
+Software developer and AI engineer. I learn how a business works, find the manual work that slows it
+down, and turn it into software people rely on every day. I use AI coding agents to ship quickly without
+lowering quality: tests first, review gates, written rules.
 
 **Open to software developer and AI engineer roles.**
 
@@ -30,6 +31,7 @@ dynamic forms and response tracking. *React, TypeScript, Node.js, Express, Postg
   PHPUnit), CI with GitHub Actions, Windows packaging
 - **AI engineering:** working with coding agents (Claude Code), prompt and rule design, test-driven agent
   workflows, LLM-powered automation
-- **Domain:** electronics manufacturing (SMT), BOMs, component sourcing
+- **Industries I've built for:** manufacturing, healthcare, e-commerce, logistics and property tech. I pick up
+  a new field fast and work closely with the people who use the software
 
 [LinkedIn](https://www.linkedin.com/in/nishan-vaghani)
