@@ -5,19 +5,31 @@ coding agents to ship them quickly without lowering quality: tests first, review
 
 **Open to software developer and AI engineer roles.**
 
-### Featured project: [SMT Portal](https://github.com/nishanvaghani/smt-portal-showcase)
+### Featured projects
 
-The production web app of an electronics assembly factory. It decodes binary machine programs, normalizes
-any customer BOM, quotes parts against five distributor APIs and writes the customer email, with logins,
-roles, https and 300+ tests.
+**[SMT Portal](https://github.com/nishanvaghani/smt-portal-showcase)**: the production web app of an
+electronics assembly factory. It decodes binary machine programs, normalizes any customer BOM, quotes parts
+against five distributor APIs and writes the customer email, with logins, roles, https and 300+ tests.
+*Python, Flask, SQLite, JavaScript.*
 
 [![SMT Portal quote page](https://raw.githubusercontent.com/nishanvaghani/smt-portal-showcase/main/screenshots/quote.png)](https://github.com/nishanvaghani/smt-portal-showcase)
 
+**[Folder Compare](https://github.com/nishanvaghani/folder-compare)**: shows what really changed between two
+revisions of an engineering job: Excel BOMs row by row (rows aligned like a text diff, every change rated
+Important / Review / Minor), PDF, Word, Gerber, images and ZIPs, with a printable sign-off report. One-click
+Windows installer, 74 tests on GitHub Actions. *PHP 8.3, JavaScript, C# installer.*
+
+**[Survey App](https://github.com/nishanvaghani/Survey-App)**: a full-stack survey app with sign-in (JWT),
+dynamic forms and response tracking. *React, TypeScript, Node.js, Express, PostgreSQL.*
+
 ### What I work with
 
-- **Languages and tools:** Python, Flask, SQLite, JavaScript, HTML / CSS, REST APIs, pytest, Git
+- **Languages and frameworks:** Python (Flask), PHP (Laravel), JavaScript / TypeScript (React, Node.js,
+  Express), Dart (Flutter), SQL (SQLite, MySQL, PostgreSQL), HTML / CSS
+- **Engineering:** REST API integrations, file-format parsing, security, automated testing (pytest,
+  PHPUnit), CI with GitHub Actions, Windows packaging
 - **AI engineering:** working with coding agents (Claude Code), prompt and rule design, test-driven agent
-  workflows
+  workflows, LLM-powered automation
 - **Domain:** electronics manufacturing (SMT), BOMs, component sourcing
 
 [LinkedIn](https://www.linkedin.com/in/nishan-vaghani)
