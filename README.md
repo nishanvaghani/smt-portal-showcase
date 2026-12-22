@@ -23,8 +23,9 @@ took hours per job.
 | **Customer email** | Writes the customer email from the quote. It includes only what wins the deal or protects the company: obsolete parts, substitutes that need the customer's OK, parts the customer supplies. Costs and vendors stay internal. |
 | **Line planning** | Next-job changeover lists (unload / keep / load), and the parts that several jobs share so their feeders can stay on the machine. |
 | **Production files** | Scrubbed BOM, XY placement files and AOI inspection files, written straight into the customer's project folder. |
+| **Machine traceability** | Reads the stencil printer's **binary programs** and the reflow oven's recipes (an Access database) straight from the machines' folders. Each work order gets a **run record**: the settings copied in at that moment, the pick-and-place programs, the stencil and notes. The page then shows what changed since the run before (oven zones, print speed, recipe, machines). |
 | **Records** | Every run is logged: who, which input files (SHA-256 fingerprints), which files were made. Each result has a link that keeps working, plus dashboards, a project history and a stencil inventory kept the same as the shop's Excel file in both directions. |
-| **Access** | Personal logins, 13 activities in 4 roles with per-person overrides, prices hidden from people without "See prices", https, and encrypted API keys. |
+| **Access** | Personal logins, 14 activities in 4 roles with per-person overrides, prices hidden from people without "See prices", https, and encrypted API keys. |
 | **Onboarding** | A **?** help panel and a guided tour on every page, offered on the first visit. |
 
 <table>
@@ -32,6 +33,8 @@ took hours per job.
 <tr><td align="center">A BOM read into one layout. A new column layout is confirmed once.</td><td align="center">The customer email, written from the quote.</td></tr>
 <tr><td><img src="screenshots/users-permissions.png" alt="Users and permissions"></td><td><img src="screenshots/guided-tour.png" alt="Guided tour"></td></tr>
 <tr><td align="center">Roles and per-person activities.</td><td align="center">The guided tour on a quote.</td></tr>
+<tr><td colspan="2"><img src="screenshots/run-record.png" alt="Run record"></td></tr>
+<tr><td colspan="2" align="center">A run record: the machines used and what changed since the run before (made-up customer).</td></tr>
 </table>
 
 ## How it is built
@@ -42,8 +45,8 @@ took hours per job.
   and filterable tables, dialogs, the guided-tour engine, print layouts.
 - **Integrations:** five distributor REST APIs (OAuth and API keys, retries, rate limits per vendor, answer
   caching where the terms allow it), Excel in and out (openpyxl / xlrd), network shares.
-- **Size:** about 12,000 lines of Python, 3,500 lines of templates, 1,900 lines of JavaScript and CSS.
-- **Quality:** 300+ automated tests (pytest). Each feature is written test-first, and the machine-file
+- **Size:** about 13,800 lines of Python, 4,200 lines of templates, 2,100 lines of JavaScript and CSS.
+- **Quality:** 340+ automated tests (pytest). Each feature is written test-first, and the machine-file
   decoder is checked against real machine exports.
 - **Operations:** runs on a Windows PC on the shop network, with one-click releases, nightly backups with a
   restore script, an auto-start task, and a separate test instance next to the live one.

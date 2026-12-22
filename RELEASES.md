@@ -1,10 +1,14 @@
 # Release history
 
-A short, public version of the project's changelog (42 releases). Newest first.
+A short, public version of the project's changelog (40+ releases). Newest first.
 
 | Version | Date | What shipped |
 |---|---|---|
-| 3.16 | 2026-12-21 | **Help on every page:** a ? panel and a guided tour offered on the first visit. "Keep for later" in the customer email regrouped by topic and part, with part numbers. |
+| 3.20 | 2026-12-22 | **Run records:** one record per work order, with the printer and oven settings copied in at that moment, the pick-and-place programs, stencil and notes. Machines from any line. The page shows what changed since the run before. Customer and project come from the machines' folders. |
+| 3.19 | 2026-12-22 | **Recipe viewer:** find a machine's recipe and read its settings by name (oven zones as a heat strip, printer speeds and pressures). Unknown values can be named with one click. |
+| 3.18 | 2026-12-22 | **Machines page:** lines, machines, their recipe folders and the names of their settings, in a versioned database with foreign keys. |
+| 3.17 | 2026-12-22 | **Tariff from checkout:** a distributor that shows the tariff only at checkout gets a cart button and a way to spread the checkout total over the lines that carry it. |
+| 3.16 | 2026-12-21 | Plain http on the https port redirected to https (old bookmarks keep working). **Help on every page:** a ? panel and a guided tour offered on the first visit. "Keep for later" in the customer email regrouped by topic and part, with part numbers. |
 | 3.15 | 2026-12-21 | **Customer email from the quote** (only what wins or protects the deal). **Wider market:** find parts nobody stocks, with approved substitutes. Quote or skip single lines. |
 | 3.14 | 2026-12-18 | **Permissions per activity:** 13 activities, 4 roles, per-person overrides; prices hidden without "See prices". One look on every page. Obsolete parts flagged with a replacement. |
 | 3.13 | 2026-12-18 | **Personal logins**, https, encrypted vendor API keys, fair per-vendor API limits. |

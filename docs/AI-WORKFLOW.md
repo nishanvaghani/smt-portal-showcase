@@ -9,7 +9,7 @@ The agent writes code under those rules.
 They are written down in the repository and in the agent's long-term memory, so they hold across sessions:
 
 - **Test first.** For every fix or new rule, a test is written first and seen failing, then the code. The
-  full suite (300+ tests) runs before anything is called done.
+  full suite (340+ tests) runs before anything is called done.
 - **Real-data check.** Every change is tried on a copy of real production data, not only on test fixtures.
 - **Design review by screenshot.** Every page change is rendered and looked at before it ships. Layout bugs
   are caught there, not by users.
@@ -24,7 +24,7 @@ They are written down in the repository and in the agent's long-term memory, so 
 
 ## What this gave
 
-- **42 releases**, each with notes written for the people who use the tool.
+- **40+ releases**, each with notes written for the people who use the tool.
 - **Security work done properly:** an adversarial review of the app ranked the findings, and each fix came
   with tests that prove it.
 - **Fast iteration on real feedback:** a screenshot from a user in the morning becomes a tested, documented

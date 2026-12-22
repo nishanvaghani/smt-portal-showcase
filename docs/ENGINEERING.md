@@ -63,7 +63,7 @@ The draft is editable, with copy and open-in-mail buttons.
 ## 5. Security for a shop-floor app
 
 It began as an open tool on a trusted network. I added the security step by step, each change with tests:
-- personal logins and sessions, and 13 activities in 4 roles with per-person overrides;
+- personal logins and sessions, and 14 activities in 4 roles with per-person overrides;
 - prices hidden from people without "See prices";
 - https and an Origin check;
 - encrypted API keys;
@@ -80,7 +80,22 @@ findings, and fixed them in priority order.
   answer.
 - There are nightly backups with a restore script, and the app warns when the backup gets old.
 
-## 7. Help that stays in step with the app
+## 7. What the machines were set to on that day
+
+**Context:** when a defect shows up weeks later, the question is what the printer and the oven were set to
+on that run. The answer used to be on the machines' own PCs, and it was overwritten by the next change.
+
+**Hard part:** two undocumented formats. The stencil printer's program is a stream of numbered binary
+records (numbers, text and embedded fiducial pictures). The oven's recipe is an Access database with one
+row per channel. The meaning of each number had to be confirmed against the machines' own screens.
+
+**What I built:** readers for both formats that work on a copy of the file. A machine master where every
+number gets a name, unit and group, all editable in the app. And a run record per work order that copies
+the settings in when the run starts. The record page shows the oven zones as a heat strip and lists
+everything that changed since the run before, by name. Values that have no name yet can be named with
+one click, and the name then applies to every recipe of that kind.
+
+## 8. Help that stays in step with the app
 
 - Every page has a help panel and a guided tour.
 - The tour points at marked elements of the page.
