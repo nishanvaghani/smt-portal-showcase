@@ -11,7 +11,8 @@ lowering quality: tests first, review gates, written rules.
 **[SMT Portal](https://github.com/nishanvaghani/smt-portal-showcase)**: the production web app of an
 electronics assembly factory. It decodes binary machine programs, normalizes any customer BOM, quotes parts
 against five distributor APIs and writes the customer email. It also keeps a record of what the printer and
-the oven were set to on every work order. Logins, roles, https and 340+ tests.
+the oven were set to on every work order, with a searchable history of problems and
+how they were fixed. Logins, roles, https and 360+ tests.
 *Python, Flask, SQLite, JavaScript.*
 
 [![SMT Portal quote page](https://raw.githubusercontent.com/nishanvaghani/smt-portal-showcase/main/screenshots/quote.png)](https://github.com/nishanvaghani/smt-portal-showcase)
