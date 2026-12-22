@@ -4,6 +4,7 @@ A short, public version of the project's changelog (40+ releases). Newest first.
 
 | Version | Date | What shipped |
 |---|---|---|
+| 3.21 | 2026-12-22 | **Trace search and problem history:** find every work order by stencil, recipe, program, machine, days or note words, and download it as CSV. Notes can be tagged with a problem type and how it was fixed, and the next run of the job shows its past problems up front. A warning when a recipe was saved again on the machine since the last run. The pick-and-place machines' own production logs show what each run made, and which runs still have no record. |
 | 3.20 | 2026-12-22 | **Run records:** one record per work order, with the printer and oven settings copied in at that moment, the pick-and-place programs, stencil and notes. Machines from any line. The page shows what changed since the run before. Customer and project come from the machines' folders. |
 | 3.19 | 2026-12-22 | **Recipe viewer:** find a machine's recipe and read its settings by name (oven zones as a heat strip, printer speeds and pressures). Unknown values can be named with one click. |
 | 3.18 | 2026-12-22 | **Machines page:** lines, machines, their recipe folders and the names of their settings, in a versioned database with foreign keys. |

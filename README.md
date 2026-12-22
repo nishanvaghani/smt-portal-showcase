@@ -23,7 +23,7 @@ took hours per job.
 | **Customer email** | Writes the customer email from the quote. It includes only what wins the deal or protects the company: obsolete parts, substitutes that need the customer's OK, parts the customer supplies. Costs and vendors stay internal. |
 | **Line planning** | Next-job changeover lists (unload / keep / load), and the parts that several jobs share so their feeders can stay on the machine. |
 | **Production files** | Scrubbed BOM, XY placement files and AOI inspection files, written straight into the customer's project folder. |
-| **Machine traceability** | Reads the stencil printer's **binary programs** and the reflow oven's recipes (an Access database) straight from the machines' folders. Each work order gets a **run record**: the settings copied in at that moment, the pick-and-place programs, the stencil and notes. The page then shows what changed since the run before (oven zones, print speed, recipe, machines). |
+| **Machine traceability** | Reads the stencil printer's **binary programs** and the reflow oven's recipes (an Access database) straight from the machines' folders. Each work order gets a **run record**: the settings copied in at that moment, the pick-and-place programs, the stencil and notes. The page then shows what changed since the run before (oven zones, print speed, recipe, machines). A trace search finds every work order by stencil, recipe, machine, days or problem type, and notes record each problem with how it was fixed, shown again when the job next runs. |
 | **Records** | Every run is logged: who, which input files (SHA-256 fingerprints), which files were made. Each result has a link that keeps working, plus dashboards, a project history and a stencil inventory kept the same as the shop's Excel file in both directions. |
 | **Access** | Personal logins, 14 activities in 4 roles with per-person overrides, prices hidden from people without "See prices", https, and encrypted API keys. |
 | **Onboarding** | A **?** help panel and a guided tour on every page, offered on the first visit. |
@@ -46,7 +46,7 @@ took hours per job.
 - **Integrations:** five distributor REST APIs (OAuth and API keys, retries, rate limits per vendor, answer
   caching where the terms allow it), Excel in and out (openpyxl / xlrd), network shares.
 - **Size:** about 13,800 lines of Python, 4,200 lines of templates, 2,100 lines of JavaScript and CSS.
-- **Quality:** 340+ automated tests (pytest). Each feature is written test-first, and the machine-file
+- **Quality:** 360+ automated tests (pytest). Each feature is written test-first, and the machine-file
   decoder is checked against real machine exports.
 - **Operations:** runs on a Windows PC on the shop network, with one-click releases, nightly backups with a
   restore script, an auto-start task, and a separate test instance next to the live one.
