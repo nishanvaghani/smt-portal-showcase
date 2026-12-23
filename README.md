@@ -46,7 +46,7 @@ took hours per job.
 - **Integrations:** five distributor REST APIs (OAuth and API keys, retries, rate limits per vendor, answer
   caching where the terms allow it), Excel in and out (openpyxl / xlrd), network shares.
 - **Size:** about 13,800 lines of Python, 4,200 lines of templates, 2,100 lines of JavaScript and CSS.
-- **Quality:** 360+ automated tests (pytest). Each feature is written test-first, and the machine-file
+- **Quality:** 400+ automated tests (pytest). Each feature is written test-first, and the machine-file
   decoder is checked against real machine exports.
 - **Operations:** runs on a Windows PC on the shop network, with one-click releases, nightly backups with a
   restore script, an auto-start task, and a separate test instance next to the live one.
